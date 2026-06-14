@@ -159,6 +159,34 @@ This project helped reinforce:
 * Spring Boot REST API
 * JPA / Hibernate
 
+## Main Menu
+
+![Main Menu](screenshots/main-menu.png)
+
+## Add Student
+
+![Add Student](screenshots/add-student.png)
+
+## View Students
+
+![View Students](screenshots/view-students.png)
+
+## Search Student
+
+![Search Student](screenshots/search-student.png)
+
+## Update Student
+
+![Update Student](screenshots/update-student.png)
+
+## Delete Student
+
+![Delete Student](screenshots/delete-student.png)
+
+## Database Table
+
+![Database Table](screenshots/database-table.png)
+
 ## Author
 
 Sajidh Yazeen
